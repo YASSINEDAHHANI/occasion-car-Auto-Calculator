@@ -1,0 +1,384 @@
+{
+  "scrape_date": "2026-01-11",
+  "cars": [
+    {
+      "brand": "ALFA ROMEO",
+      "model": "GIULIA",
+      "year": 2026,
+      "price": 120000
+    },
+    {
+      "brand": "ALFA ROMEO",
+      "model": "GIULIETTA",
+      "year": 2026,
+      "price": 350000
+    },
+    {
+      "brand": "AUDI",
+      "model": "A4",
+      "year": 2026,
+      "price": 335000
+    },
+    {
+      "brand": "AUDI",
+      "model": "Q5",
+      "year": 2026,
+      "price": 400000
+    },
+    {
+      "brand": "BMW",
+      "model": "SÉRIE 1",
+      "year": 2026,
+      "price": 240000
+    },
+    {
+      "brand": "BMW",
+      "model": "X1",
+      "year": 2026,
+      "price": 227000
+    },
+    {
+      "brand": "BMW",
+      "model": "X5",
+      "year": 2026,
+      "price": 230000
+    },
+    {
+      "brand": "CHERY",
+      "model": "QQ",
+      "year": 2026,
+      "price": 150000
+    },
+    {
+      "brand": "CITROEN",
+      "model": "BERLINGO",
+      "year": 2026,
+      "price": 148000
+    },
+    {
+      "brand": "CITROEN",
+      "model": "C3",
+      "year": 2026,
+      "price": 170000
+    },
+    {
+      "brand": "CUPRA",
+      "model": "FORMENTOR",
+      "year": 2026,
+      "price": 385000
+    },
+    {
+      "brand": "DACIA",
+      "model": "LOGAN",
+      "year": 2026,
+      "price": 167000
+    },
+    {
+      "brand": "DACIA",
+      "model": "SANDERO",
+      "year": 2026,
+      "price": 120000
+    },
+    {
+      "brand": "DACIA",
+      "model": "SANDERO STREETWAY",
+      "year": 2026,
+      "price": 163000
+    },
+    {
+      "brand": "FIAT",
+      "model": "PUNTO",
+      "year": 2026,
+      "price": 111000
+    },
+    {
+      "brand": "FIAT",
+      "model": "DOBLO",
+      "year": 2026,
+      "price": 130000
+    },
+    {
+      "brand": "FORD",
+      "model": "KUGA",
+      "year": 2026,
+      "price": 180000
+    },
+    {
+      "brand": "FORD",
+      "model": "FOCUS",
+      "year": 2026,
+      "price": 170000
+    },
+    {
+      "brand": "HONDA",
+      "model": "ACCORD",
+      "year": 2026,
+      "price": 185000
+    },
+    {
+      "brand": "HONDA",
+      "model": "CR-V",
+      "year": 2026,
+      "price": 85000
+    },
+    {
+      "brand": "HYUNDAI",
+      "model": "SANTA FE",
+      "year": 2026,
+      "price": 95000
+    },
+    {
+      "brand": "HYUNDAI",
+      "model": "GRAND I10",
+      "year": 2026,
+      "price": 143000
+    },
+    {
+      "brand": "HYUNDAI",
+      "model": "ACCENT",
+      "year": 2026,
+      "price": 120000
+    },
+    {
+      "brand": "HYUNDAI",
+      "model": "TUCSON",
+      "year": 2026,
+      "price": 359900
+    },
+    {
+      "brand": "JEEP",
+      "model": "RENEGADE",
+      "year": 2026,
+      "price": 212500
+    },
+    {
+      "brand": "JEEP",
+      "model": "COMPASS",
+      "year": 2026,
+      "price": 195000
+    },
+    {
+      "brand": "KIA",
+      "model": "CARENS",
+      "year": 2026,
+      "price": 210000
+    },
+    {
+      "brand": "KIA",
+      "model": "SPORTAGE",
+      "year": 2026,
+      "price": 315000
+    },
+    {
+      "brand": "KIA",
+      "model": "SPORTAGE HEV",
+      "year": 2026,
+      "price": 240000
+    },
+    {
+      "brand": "KIA",
+      "model": "SORENTO HEV",
+      "year": 2026,
+      "price": 299900
+    },
+    {
+      "brand": "LAND ROVER",
+      "model": "RANGE ROVER",
+      "year": 2026,
+      "price": 425000
+    },
+    {
+      "brand": "LAND ROVER",
+      "model": "RANGE ROVER EVOQUE",
+      "year": 2026,
+      "price": 215000
+    },
+    {
+      "brand": "LEXUS",
+      "model": "RX",
+      "year": 2026,
+      "price": 560000
+    },
+    {
+      "brand": "LEXUS",
+      "model": "ES",
+      "year": 2026,
+      "price": 370000
+    },
+    {
+      "brand": "MERCEDES",
+      "model": "CLASSE A",
+      "year": 2026,
+      "price": 459000
+    },
+    {
+      "brand": "MERCEDES",
+      "model": "CLASSE E",
+      "year": 2026,
+      "price": 213000
+    },
+    {
+      "brand": "MERCEDES",
+      "model": "SLC",
+      "year": 2026,
+      "price": 390000
+    },
+    {
+      "brand": "MINI",
+      "model": "COOPER 5 PORTES",
+      "year": 2026,
+      "price": 95000
+    },
+    {
+      "brand": "MINI",
+      "model": "COOPER 3 PORTES",
+      "year": 2026,
+      "price": 135000
+    },
+    {
+      "brand": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "year": 2026,
+      "price": 165000
+    },
+    {
+      "brand": "MITSUBISHI",
+      "model": "L200",
+      "year": 2026,
+      "price": 160000
+    },
+    {
+      "brand": "NISSAN",
+      "model": "JUKE",
+      "year": 2026,
+      "price": 138000
+    },
+    {
+      "brand": "NISSAN",
+      "model": "MICRA",
+      "year": 2026,
+      "price": 179000
+    },
+    {
+      "brand": "NISSAN",
+      "model": "QASHQAI",
+      "year": 2026,
+      "price": 225000
+    },
+    {
+      "brand": "OPEL",
+      "model": "CORSA",
+      "year": 2026,
+      "price": 176000
+    },
+    {
+      "brand": "OPEL",
+      "model": "ASTRA",
+      "year": 2026,
+      "price": 175000
+    },
+    {
+      "brand": "PORSCHE",
+      "model": "MACAN",
+      "year": 2026,
+      "price": 720000
+    },
+    {
+      "brand": "PORSCHE",
+      "model": "CAYENNE",
+      "year": 2026,
+      "price": 570000
+    },
+    {
+      "brand": "RENAULT",
+      "model": "KADJAR",
+      "year": 2026,
+      "price": 135000
+    },
+    {
+      "brand": "RENAULT",
+      "model": "CLIO",
+      "year": 2026,
+      "price": 320000
+    },
+    {
+      "brand": "RENAULT",
+      "model": "MÉGANE E-TECH",
+      "year": 2026,
+      "price": 192000
+    },
+    {
+      "brand": "SEAT",
+      "model": "IBIZA",
+      "year": 2026,
+      "price": 230000
+    },
+    {
+      "brand": "SEAT",
+      "model": "LEON",
+      "year": 2026,
+      "price": 325000
+    },
+    {
+      "brand": "SKODA",
+      "model": "OCTAVIA",
+      "year": 2026,
+      "price": 260000
+    },
+    {
+      "brand": "SKODA",
+      "model": "KAROQ",
+      "year": 2026,
+      "price": 170000
+    },
+    {
+      "brand": "SUZUKI",
+      "model": "SWIFT",
+      "year": 2026,
+      "price": 63000
+    },
+    {
+      "brand": "TOYOTA",
+      "model": "YARIS",
+      "year": 2026,
+      "price": 125000
+    },
+    {
+      "brand": "VOLKSWAGEN",
+      "model": "JETTA",
+      "year": 2026,
+      "price": 320000
+    },
+    {
+      "brand": "VOLKSWAGEN",
+      "model": "TOUAREG",
+      "year": 2026,
+      "price": 149000
+    },
+    {
+      "brand": "VOLKSWAGEN",
+      "model": "TOURAN",
+      "year": 2026,
+      "price": 155000
+    },
+    {
+      "brand": "VOLVO",
+      "model": "XC40",
+      "year": 2026,
+      "price": 111000
+    },
+    {
+      "brand": "VOLVO",
+      "model": "S40",
+      "year": 2026,
+      "price": 410000
+    },
+    {
+      "brand": "VOLVO",
+      "model": "XC60",
+      "year": 2026,
+      "price": 239000
+    }
+  ],
+  "total_cars": 63
+}

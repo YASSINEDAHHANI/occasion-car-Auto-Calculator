@@ -1,0 +1,3030 @@
+{
+    "ALFA ROMEO": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE ITALIEN FONDÉ LE 24 JUIN 1910 À MILAN. IL EST DEVENU FILIALE DU GROUPE STELLANTIS DEPUIS JANVIER 2021 APRÈS AVOIR FAIT PARTIE DU GROUPE FIAT CHRYSLER AUTOMOBILES (FCA).",
+            "price": 515000
+        },
+        {
+            "model": "DIESEL8 CV210 CH",
+            "price": 289990
+        },
+        {
+            "model": "ESSENCE MHEV6 CV136 CH",
+            "price": 358500
+        },
+        {
+            "model": "DIESEL - ESSENCE MHEV8 CV130 CH",
+            "price": 484500
+        },
+        {
+            "model": "ZEEKR",
+            "price": 300000
+        },
+        {
+            "model": "GIULIA",
+            "price": 120000
+        },
+        {
+            "model": "GIULIETTA",
+            "price": 350000
+        },
+        {
+            "model": "34 25 RÉPONDRE 4 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "AUDI": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE ALLEMAND, FILIALE DU GROUPE VOLKSWAGEN. SON SIÈGE SOCIAL EST BASÉ À INGOLSTADT EN BAVIÈRE. LA GAMME  EST PRÉSENTE SUR LA PLUPART DES SEGMENTS Y COMPRIS SUR CELUI DES VÉHICULES SPORTIFS DE PRESTIGE GRÂCE À SES DEUX FILIALES :  SPORT & LAMBORGHINI.",
+            "price": 358000
+        },
+        {
+            "model": "ESSENCE6 CV116 CH",
+            "price": 359000
+        },
+        {
+            "model": "DIESEL8 CV150 CH",
+            "price": 411000
+        },
+        {
+            "model": "DIESEL MHEV8 CV204 CH",
+            "price": 690000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE11 CV299 CH",
+            "price": 782000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 CV462 CH",
+            "price": 1521000
+        },
+        {
+            "model": "DIESEL MHEV12 CV286 CH",
+            "price": 355000
+        },
+        {
+            "model": "DIESEL MHEV8 CV150 CH",
+            "price": 419000
+        },
+        {
+            "model": "DIESEL MHEV8 CV150 À 193 CH",
+            "price": 528000
+        },
+        {
+            "model": "DIESEL12 CV286 CH",
+            "price": 1200000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 CV395 CH",
+            "price": 997350
+        },
+        {
+            "model": "ELECTRIQUE22 CV410 CH",
+            "price": 840000
+        },
+        {
+            "model": "CONTINUER",
+            "price": 285000
+        },
+        {
+            "model": "A4",
+            "price": 335000
+        },
+        {
+            "model": "Q5",
+            "price": 400000
+        },
+        {
+            "model": "380 15 RÉPONDRE 4 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "BMW": [
+        {
+            "model": "(BAYERISCHE MOTOREN WERKE EN ALLEMAND) EST UN CONSTRUCTEUR AUTOMOBILE DE VÉHICULES HAUT DE GAMME, SPORTIVES ET DE MOTOS, APRÈS AVOIR ÉTÉ UN CONSTRUCTEUR DE MOTEURS D'AVIONS. FONDÉE EN 1916 À MUNICH, LE GROUPE  A RACHETÉ MINI ET ROLLS-ROYCE.",
+            "price": 334000
+        },
+        {
+            "model": "DIESEL MHEV8 CV150 CH",
+            "price": 446000
+        },
+        {
+            "model": "DIESEL - DIESEL MHEV8 CV150 CH",
+            "price": 489700
+        },
+        {
+            "model": "DIESEL MHEV8 CV150 À 190 CH",
+            "price": 710000
+        },
+        {
+            "model": "DIESEL8 CV190 CH",
+            "price": 585000
+        },
+        {
+            "model": "ESSENCE11 À 17 CV184 À 510 CH",
+            "price": 715000
+        },
+        {
+            "model": "DIESEL MHEV - ESSENCE MHEV8 À 11 CV197 À 208 CH",
+            "price": 704000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE11 À 17 CV299 À 313 CH",
+            "price": 965000
+        },
+        {
+            "model": "ELECTRIQUE17 À 25 CV340 À 601 CH",
+            "price": 1393000
+        },
+        {
+            "model": "DIESEL MHEV - ESSENCE MHEV17 À 25 CV299 À 544 CH",
+            "price": 1550000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 À 25 CV489 À 571 CH",
+            "price": 2100000
+        },
+        {
+            "model": "ELECTRIQUE19 CV544 CH",
+            "price": 1573000
+        },
+        {
+            "model": "DIESEL MHEV - ESSENCE MHEV12 À 25 CV340 À 530 CH",
+            "price": 1564000
+        },
+        {
+            "model": "DIESEL8 CV197 CH",
+            "price": 658000
+        },
+        {
+            "model": "DIESEL - ESSENCE8 À 17 CV190 À 360 CH",
+            "price": 815000
+        },
+        {
+            "model": "DIESEL MHEV12 CV298 CH",
+            "price": 968000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 CV489 CH",
+            "price": 994000
+        },
+        {
+            "model": "DIESEL - ESSENCE12 À 25 CV352 À 530 CH",
+            "price": 985000
+        },
+        {
+            "model": "ELECTRIQUE15 À 25 CV326 À 523 CH",
+            "price": 1797000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE25 CV476 À 653 CH",
+            "price": 761000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 89000
+        },
+        {
+            "model": "SÉRIE 1",
+            "price": 240000
+        },
+        {
+            "model": "X1",
+            "price": 227000
+        },
+        {
+            "model": "X5",
+            "price": 230000
+        },
+        {
+            "model": "26 12 RÉPONDRE 4 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "BYD": [
+        {
+            "model": "( BUILD YOUR DREAMS ) EST UN CONSTRUCTEUR AUTOMOBILE CHINOIS BASÉ À SHENZHEN, DANS LE GUANGDONG, EN CHINE. LA FILIALE AUTOMOBILE DE L'ENTREPRISE DÉDIE AUJOURD'HUI SES ACTIVITÉS À LA MOBILITÉ ÉLECTRIQUE. ELLE A TOTALISÉ À CE JOUR PLUS DE 3 MILLION DE VÉHICULES 100% ÉLECTRIQUE VENDUS DANS LE MONDE !",
+            "price": 199900
+        },
+        {
+            "model": "ELECTRIQUE4 CV75 CH",
+            "price": 339900
+        },
+        {
+            "model": "ELECTRIQUE10 CV204 CH",
+            "price": 259900
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE9 CV212 CH",
+            "price": 469900
+        },
+        {
+            "model": "ELECTRIQUE11 À 17 CV313 À 530 CH",
+            "price": 659900
+        },
+        {
+            "model": "ELECTRIQUE10 CV516 CH",
+            "price": 359900
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE9 À 11 CV217 À 323 CH",
+            "price": 489900
+        },
+        {
+            "model": "ELECTRIQUE11 CV313 À 530 CH",
+            "price": 709900
+        },
+        {
+            "model": "ZEEKR",
+            "price": 365000
+        },
+        {
+            "model": "SEAL U PHEV",
+            "price": 365000
+        },
+        {
+            "model": "48 12 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "CHERY": [
+        {
+            "model": "INTERNATIONAL EST UNE SOCIÉTÉ CHINOISE IMPLANTÉE À LA VILLE DE WUHU, À 500KM DE SHANGHAI ET ELLE EST PRÉSENTE DANS PLUS DE 80 PAYS DANS LE MONDE AVEC DIX USINES DE MONTAGE NOTAMMENT EN EGYPTE, MALAISIE, RUSSIE, L’UKRAINE, LE VÉNÉZUELA, ETC.  DISPOSE DE SA PROPRE USINE DE MONTAGE AU BRÉSIL.",
+            "price": 145000
+        },
+        {
+            "model": "ESSENCE9 CV109 CH",
+            "price": 163000
+        },
+        {
+            "model": "0 CV0 CH",
+            "price": 165000
+        },
+        {
+            "model": "ESSENCE9 CV147 CH",
+            "price": 229000
+        },
+        {
+            "model": "HYBRIDE11 CV211 CH",
+            "price": 309000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE11 CV346 CH",
+            "price": 369000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 112000
+        },
+        {
+            "model": "QQ",
+            "price": 150000
+        },
+        {
+            "model": "BONJOUR, ES CE QQ1 AURAIT UNE IDÉE SUR L’AFFICHAGE DE LA TEMPÉRATURE AMBIANTE SUR LE TABLEAU DE BORD DE LA TIGGO 7 PRO. MERCI",
+            "price": 227000
+        },
+        {
+            "model": "138 49 RÉPONDRE 1 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "CITROEN": [
+        {
+            "model": "CITROËN EST UN CONSTRUCTEUR AUTOMOBILE FRANÇAIS FONDÉE EN MARS 1919 PAR ANDRÉ CITROËN. LA MARQUE A TOUJOURS ÉTÉ RÉPUTÉE POUR SES TECHNOLOGIES D'AVANT-GARDE ET, À PLUSIEURS REPRISES, ELLE A RÉVOLUTIONNÉ LE MONDE DE L'INDUSTRIE DE L'AUTOMOBILE PAR DES MODÈLES MYTHIQUES NOTAMMENT LES 2 CV, DS, MÉHARI ET BIEN PLUS ENCORE...",
+            "price": 90900
+        },
+        {
+            "model": "ELECTRIQUE5 CV8 CH",
+            "price": 227900
+        },
+        {
+            "model": "ESSENCE - ESSENCE MHEV7 CV130 À 145 CH",
+            "price": 217900
+        },
+        {
+            "model": "ESSENCE MHEV7 CV145 CH",
+            "price": 295900
+        },
+        {
+            "model": "DIESEL6 CV130 CH",
+            "price": 195900
+        },
+        {
+            "model": "ZEEKR",
+            "price": 159000
+        },
+        {
+            "model": "BERLINGO",
+            "price": 148000
+        },
+        {
+            "model": "C3",
+            "price": 170000
+        },
+        {
+            "model": "52 7 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "ESSAI",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "CUPRA": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE ESPAGNOL, FONDÉ EN FÉVRIER 2018 ET ACTUELLEMENT BASÉ À ABRERA DANS LA RÉGION DE BARCELONE. APPARTENANT AU GROUPE ALLEMAND VOLKSWAGEN,  ÉTAIT AUPARAVANT LA DIVISION SPORTIVE DU CONSTRUCTEUR AUTOMOBILE SEAT JUSQU'EN 2018 POUR DEVENIR UNE MARQUE À PART ENTIÈRE.",
+            "price": 370900
+        },
+        {
+            "model": "DIESEL - ESSENCE8 À 11 CV150 À 300 CH",
+            "price": 483900
+        },
+        {
+            "model": "ESSENCE11 CV300 CH",
+            "price": 392900
+        },
+        {
+            "model": "DIESEL8 CV150 CH",
+            "price": 452000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE11 CV245 CH",
+            "price": 407900
+        },
+        {
+            "model": "ESSENCE8 CV150 CH",
+            "price": 455000
+        },
+        {
+            "model": "CONTINUER",
+            "price": 390000
+        },
+        {
+            "model": "FORMENTOR",
+            "price": 385000
+        },
+        {
+            "model": "2 3 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "INÉDIT",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "DACIA": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE ROUMAIN FONDÉ EN 1966, DEVENU EN 1999 FILIALE DU GROUPE FRANÇAIS RENAULT GROUP. CONNU POUR PROPOSER DES MODÈLES ABORDABLES FINANCIÈREMENT, CES DERNIERS SONT VENDUS DANS 44 PAYS. EN AVRIL 2022,  ANNONCE AVOIR ATTEINT LES 10 MILLION DE VÉHICULES PRODUITS.",
+            "price": 204000
+        },
+        {
+            "model": "ELECTRIQUE4 CV65 CH",
+            "price": 130000
+        },
+        {
+            "model": "DIESEL - ESSENCE6 À 7 CV95 À 100 CH",
+            "price": 155000
+        },
+        {
+            "model": "DIESEL - ESSENCE6 À 7 CV100 À 102 CH",
+            "price": 137000
+        },
+        {
+            "model": "DIESEL6 CV102 CH",
+            "price": 256900
+        },
+        {
+            "model": "HYBRIDE7 CV140 CH",
+            "price": 226900
+        },
+        {
+            "model": "DIESEL - ESSENCE6 À 7 CV115 À 150 CH",
+            "price": 264500
+        },
+        {
+            "model": "DIESEL6 CV115 CH",
+            "price": 293000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 167000
+        },
+        {
+            "model": "LOGAN",
+            "price": 167000
+        },
+        {
+            "model": "SANDERO",
+            "price": 120000
+        },
+        {
+            "model": "SANDERO STREETWAY",
+            "price": 163000
+        },
+        {
+            "model": "38 20 RÉPONDRE 2 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "INÉDIT",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "DS": [
+        {
+            "model": "AUTOMOBILES EST UN CONSTRUCTEUR FRANÇAIS DU SEGMENT PREMIUM APPARTENANT AU GROUPE STELLANTIS. À L'ORIGINE, LA LIGNE  ÉTAIT UNE FAMILLE DE MODÈLES AU SEIN DE LA MARQUE CITROËN DE 2009 À 2014, AVANT DE DEVENIR UNE MARQUE À PART ENTIÈRE. SA PREMIÈRE PRÉSENTATION OFFICIELLE A LIEU LE 3 MARS 2015 AU SALON DE GENÈVE.",
+            "price": 409900
+        },
+        {
+            "model": "DIESEL6 CV130 CH",
+            "price": 469900
+        },
+        {
+            "model": "ZEEKR",
+            "price": 170000
+        },
+        {
+            "model": "2018 • DIESEL • 105.000 KM",
+            "price": 320000
+        },
+        {
+            "model": "2023 • DIESEL • 14.900 KM",
+            "price": 310000
+        },
+        {
+            "model": "2023 • DIESEL MHEV • 2.500 KM",
+            "price": 230000
+        },
+        {
+            "model": "20 31 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "FIAT": [
+        {
+            "model": "( FABBRICA ITALIANA AUTOMOBILI TORINO ) EST UN CONSTRUCTEUR AUTOMOBILE ITALIEN, BASÉ AU LINGOTTO À TURIN. DEPUIS 2021, LA MARQUE EST PASSÉE SOUS LE GIRON DU GROUPE STELLANTIS LA GAMME DES VÉHICULES  PRÉSENTE AU MAROC EST GARANTIE 3 ANS OU 100.000 KM",
+            "price": 190000
+        },
+        {
+            "model": "ESSENCE8 CV140 CH",
+            "price": 249900
+        },
+        {
+            "model": "ESSENCE MHEV7 CV145 CH",
+            "price": 420900
+        },
+        {
+            "model": "ELECTRIQUE9 CV156 CH",
+            "price": 213150
+        },
+        {
+            "model": "ZEEKR",
+            "price": 137000
+        },
+        {
+            "model": "PUNTO",
+            "price": 111000
+        },
+        {
+            "model": "DOBLO",
+            "price": 130000
+        },
+        {
+            "model": "105 21 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "SALON",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "FORD": [
+        {
+            "model": "EN 1903, HENRY  ET ONZE AUTRES INVESTISSEURS FONDENT À DEARBORN L'ENTREPRISE . BASÉ À DETROIT, DANS L'ÉTAT DU MICHIGAN,  MOTOR COMPANY EST UN CONSTRUCTEUR AUTOMOBILE AMÉRICAIN QUI AUJOURD'HUI PROPOSE UNE GAMME COMPORTANT UN LARGE ÉVENTAIL DE VÉHICULES DANS L'ÈRE DU TEMPS ET PRÉSENTS DANS TOUS LES SEGMENTS !",
+            "price": 350000
+        },
+        {
+            "model": "HYBRIDE14 CV190 CH",
+            "price": 315000
+        },
+        {
+            "model": "HYBRIDE9 CV210 CH",
+            "price": 380000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 230000
+        },
+        {
+            "model": "KUGA",
+            "price": 180000
+        },
+        {
+            "model": "FOCUS",
+            "price": 170000
+        },
+        {
+            "model": "23 29 RÉPONDRE 2 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "ESSAI",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "GEELY": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE CHINOIS FAISANT PARTIE DU GROUPE ZHEJIANG  HOLDING, FONDÉ EN 1986. AUJOURD'HUI, LE GROUPE DÉTIENT LES MARQUES  AUTO, LOTUS, LYNK & CO, PROTON ET VOLVO. EN 2018, LE GROUPE A VENDU PLUS DE 1,5 MILLION DE VOITURES !",
+            "price": 149900
+        },
+        {
+            "model": "ESSENCE9 CV103 CH",
+            "price": 189900
+        },
+        {
+            "model": "ESSENCE8 À 9 CV122 CH",
+            "price": 219900
+        },
+        {
+            "model": "ESSENCE9 CV174 CH",
+            "price": 315000
+        },
+        {
+            "model": "ELECTRIQUE8 CV204 CH",
+            "price": 249900
+        },
+        {
+            "model": "36 18 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "SALON",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "HONDA": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE JAPONAIS. C'EST ÉGALEMENT UN CONSTRUCTEUR DE MOTOCYCLETTES, DE QUADS, DE SCOOTERS, D'AVIONS D'AFFAIRES, DE GÉNÉRATEURS ÉLECTRIQUES, DE MOTEURS DE BATEAUX ET D'ÉQUIPEMENTS DE JARDINAGE ET DE BRICOLAGE...",
+            "price": 215000
+        },
+        {
+            "model": "HYBRIDE9 CV109 CH",
+            "price": 337000
+        },
+        {
+            "model": "HYBRIDE9 CV129 CH",
+            "price": 450000
+        },
+        {
+            "model": "HYBRIDE11 CV204 CH",
+            "price": 580000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 95000
+        },
+        {
+            "model": "ACCORD",
+            "price": 185000
+        },
+        {
+            "model": "CR-V",
+            "price": 85000
+        },
+        {
+            "model": "35 11 RÉPONDRE 1 RÉPONSE(S)",
+            "price": 330000
+        },
+        {
+            "model": "30 13 RÉPONDRE",
+            "price": 217545
+        },
+        {
+            "model": "57 41 RÉPONDRE 3 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "HYUNDAI": [
+        {
+            "model": "MOTORS COMPANY EST UN CONSTRUCTEUR AUTOMOBILE SUD-CORÉEN FONDÉ EN 1967 ET FILIALE DE  MOTOR GROUP. DEPUIS 2010, IL S'EST HISSÉ AU RANG DE QUATRIÈME CONSTRUCTEUR MONDIAL AVEC UNE CAPACITÉ DE PRODUCTION DE 1,8 MILLION DE VÉHICULES. EN 2020,  ANNONCE LA CRÉATION D'UNE NOUVELLE MARQUE BAPTISÉE IONIQ DÉDIÉE AUX VOITURES ÉLECTRIQUES.",
+            "price": 162900
+        },
+        {
+            "model": "ESSENCE6 CV67 CH",
+            "price": 162900
+        },
+        {
+            "model": "ESSENCE7 CV83 CH",
+            "price": 194900
+        },
+        {
+            "model": "ESSENCE - ESSENCE MHEV6 À 8 CV100 CH",
+            "price": 337900
+        },
+        {
+            "model": "HYBRIDE9 CV141 CH",
+            "price": 264900
+        },
+        {
+            "model": "ESSENCE9 CV115 CH",
+            "price": 210900
+        },
+        {
+            "model": "HYBRIDE9 CV139 À 141 CH",
+            "price": 379900
+        },
+        {
+            "model": "HYBRIDE11 CV195 CH",
+            "price": 359900
+        },
+        {
+            "model": "DIESEL6 CV134 CH",
+            "price": 359900
+        },
+        {
+            "model": "HYBRIDE11 CV230 CH",
+            "price": 399900
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE11 CV253 CH",
+            "price": 515900
+        },
+        {
+            "model": "HYBRIDE9 CV215 CH",
+            "price": 599000
+        },
+        {
+            "model": "ELECTRIQUE11 À 15 CV217 À 306 CH",
+            "price": 629900
+        },
+        {
+            "model": "ZEEKR",
+            "price": 325000
+        },
+        {
+            "model": "SANTA FE",
+            "price": 95000
+        },
+        {
+            "model": "GRAND I10",
+            "price": 143000
+        },
+        {
+            "model": "ACCENT",
+            "price": 120000
+        },
+        {
+            "model": "0 0 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "JEEP": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE AMÉRICAIN APPARTENANT DEPUIS 2010 AU GROUPE FIAT, DEVENU STELLANTIS EN 2021 À LA SUITE DE LA FUSION DES GROUPES FIAT-CHRYSLER AUTOMOBILES ET PSA.",
+            "price": 275000
+        },
+        {
+            "model": "ESSENCE MHEV7 CV100 CH",
+            "price": 294000
+        },
+        {
+            "model": "ESSENCE MHEV7 CV130 CH",
+            "price": 356000
+        },
+        {
+            "model": "ESSENCE MHEV8 CV130 CH",
+            "price": 664000
+        },
+        {
+            "model": "ESSENCE11 CV293 CH",
+            "price": 844000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 200000
+        },
+        {
+            "model": "RENEGADE",
+            "price": 212500
+        },
+        {
+            "model": "COMPASS",
+            "price": 195000
+        },
+        {
+            "model": "54 30 RÉPONDRE 1 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "ACTU. INTERNATIONALE",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "KIA": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE SUD-CORÉEN CRÉÉ EN 1944. IL POSSÈDE DES USINES EN CHINE, AUX ÉTATS-UNIS EN SLOVAQUIE ET EN CORÉE DU SUD. AU MAROC,  PROPOSE AU MOINS 8 VÉHICULES DANS SA GAMME AVEC DES MOTORISATIONS ESSENCE, DIESEL ET HYBRIDE, ET UNE GARANTIE DE 5 ANS OU 100.000 KM.",
+            "price": 150900
+        },
+        {
+            "model": "ESSENCE6 CV67 À 84 CH",
+            "price": 197900
+        },
+        {
+            "model": "ESSENCE9 CV115 CH",
+            "price": 248900
+        },
+        {
+            "model": "DIESEL6 CV136 CH",
+            "price": 381900
+        },
+        {
+            "model": "HYBRIDE9 CV215 CH",
+            "price": 448000
+        },
+        {
+            "model": "DIESEL9 CV202 CH",
+            "price": 448000
+        },
+        {
+            "model": "ELECTRIQUE8 CV204 CH",
+            "price": 657900
+        },
+        {
+            "model": "ELECTRIQUE9 À 13 CV325 À 585 CH",
+            "price": 969900
+        },
+        {
+            "model": "ELECTRIQUE9 CV385 CH",
+            "price": 378900
+        },
+        {
+            "model": "ZEEKR",
+            "price": 207000
+        },
+        {
+            "model": "CARENS",
+            "price": 210000
+        },
+        {
+            "model": "SPORTAGE",
+            "price": 315000
+        },
+        {
+            "model": "SPORTAGE HEV",
+            "price": 240000
+        },
+        {
+            "model": "57 15 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "LAND ROVER": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE BRITANNIQUE FONDÉ PAR LES FRÈRES WILKS À SOLIHULL EN ANGLETERRE. DEPUIS 1948, LA MARQUE S'EST SPÉCIALISÉE DANS LA FABRICATION DES SUV DE LUXE ET DE VÉHICULES TOUT-TERRAIN CONNUS PAR LEUR CAPACITÉS INÉDITES DE FRANCHISSEMENT. DEPUIS MARS 2008, LA MARQUE APPARTIENT AU CONSTRUCTEUR INDIEN TATA MOTORS !",
+            "price": 473900
+        },
+        {
+            "model": "DIESEL MHEV8 CV163 À 204 CH",
+            "price": 617800
+        },
+        {
+            "model": "DIESEL MHEV8 CV204 CH",
+            "price": 768800
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 CV404 CH",
+            "price": 760600
+        },
+        {
+            "model": "DIESEL12 CV200 CH",
+            "price": 754000
+        },
+        {
+            "model": "DIESEL12 CV250 CH",
+            "price": 1156500
+        },
+        {
+            "model": "DIESEL - ESSENCE12 À 17 CV249 À 530 CH",
+            "price": 1343300
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 CV440 À 510 CH",
+            "price": 774600
+        },
+        {
+            "model": "DIESEL12 CV249 CH",
+            "price": 1466200
+        },
+        {
+            "model": "DIESEL12 CV350 CH",
+            "price": 1556200
+        },
+        {
+            "model": "ZEEKR",
+            "price": 530000
+        },
+        {
+            "model": "RANGE ROVER",
+            "price": 425000
+        },
+        {
+            "model": "RANGE ROVER EVOQUE",
+            "price": 215000
+        },
+        {
+            "model": "12 8 RÉPONDRE 4 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "LEXUS": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE CRÉÉ EN 1989 APPARTENANT AU GROUPE JAPONAIS TOYOTA. IL S'AGIT DE LA DIVISION HAUT DE GAMME DE CE DERNIER. LES MODÈLES COMPOSANT LA GAMME  SONT, SELON LES PAYS, DES MODÈLES ISSUS DE LA GAMME JAPONAISE DE TOYOTA OU DES MODÈLES DE CONCEPTION PROPRE À . L’EUROPE ET LE MAROC ONT TOUJOURS EU DES MODÈLES CONÇUS PAR LA MARQUE.",
+            "price": 549000
+        },
+        {
+            "model": "HYBRIDE14 CV218 CH",
+            "price": 475000
+        },
+        {
+            "model": "HYBRIDE11 CV199 CH",
+            "price": 565000
+        },
+        {
+            "model": "HYBRIDE14 CV244 CH",
+            "price": 700000
+        },
+        {
+            "model": "CONTINUER",
+            "price": 380000
+        },
+        {
+            "model": "RX",
+            "price": 560000
+        },
+        {
+            "model": "ES",
+            "price": 370000
+        },
+        {
+            "model": "20 15 RÉPONDRE 3 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "MAZDA": [
+        {
+            "model": "NEUVE AU MAROC",
+            "price": 271450
+        },
+        {
+            "model": "ESSENCE9 CV120 CH",
+            "price": 283200
+        },
+        {
+            "model": "ESSENCE11 CV145 CH",
+            "price": 264000
+        },
+        {
+            "model": "ESSENCE6 CV105 CH",
+            "price": 389580
+        },
+        {
+            "model": "ZEEKR",
+            "price": 58000
+        },
+        {
+            "model": "2011 • ESSENCE • 240.000 KM",
+            "price": 69000
+        },
+        {
+            "model": "2007 • ESSENCE • 169.000 KM",
+            "price": 67000
+        },
+        {
+            "model": "30 4 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "MERCEDES": [
+        {
+            "model": "NEUVE AU MAROC",
+            "price": 396000
+        },
+        {
+            "model": "DIESEL MHEV8 CV150 CH",
+            "price": 454000
+        },
+        {
+            "model": "DIESEL8 CV150 CH",
+            "price": 524000
+        },
+        {
+            "model": "DIESEL MHEV8 CV197 CH",
+            "price": 529000
+        },
+        {
+            "model": "DIESEL MHEV8 CV190 CH",
+            "price": 599000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE11 CV313 CH",
+            "price": 815000
+        },
+        {
+            "model": "ESSENCE MHEV11 CV204 À 258 CH",
+            "price": 895000
+        },
+        {
+            "model": "DIESEL MHEV12 CV286 CH",
+            "price": 1970000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 CV367 CH",
+            "price": 454000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE11 CV320 CH",
+            "price": 810000
+        },
+        {
+            "model": "DIESEL MHEV8 CV197 À 269 CH",
+            "price": 949000
+        },
+        {
+            "model": "DIESEL - DIESEL MHEV8 À 12 CV269 À 367 CH",
+            "price": 1199000
+        },
+        {
+            "model": "DIESEL MHEV12 CV367 CH",
+            "price": 1740000
+        },
+        {
+            "model": "DIESEL - ESSENCE12 À 23 CV330 À 585 CH",
+            "price": 649000
+        },
+        {
+            "model": "ELECTRIQUE9 CV190 CH",
+            "price": 679000
+        },
+        {
+            "model": "ELECTRIQUE17 CV292 CH",
+            "price": 1690000
+        },
+        {
+            "model": "ELECTRIQUE17 À 21 CV360 À 544 CH",
+            "price": 1016000
+        },
+        {
+            "model": "ELECTRIQUE17 À 21 CV292 À 408 CH",
+            "price": 1880000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 285000
+        },
+        {
+            "model": "CLASSE A",
+            "price": 459000
+        },
+        {
+            "model": "CLASSE E",
+            "price": 213000
+        },
+        {
+            "model": "SLC",
+            "price": 390000
+        },
+        {
+            "model": "7 9 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "MG": [
+        {
+            "model": "MOTOR ANCIENNEMENT APPELÉ ( MORRIS GARAGES ) EST UN CONSTRUCTEUR AUTOMOBILE BRITANNIQUE DE VOITURES DE SPORT FONDÉ EN 1924 À OXFORD EN ANGLETERRE. DEPUIS 2006, LA MARQUE APPARTIENT À SAIC MOTOR EUROPE, FILIALE DU GROUPE CHINOIS SHANGHAI AUTOMOTIVE INDUSTRY CORPORATION (SAIC).",
+            "price": 194000
+        },
+        {
+            "model": "HYBRIDE9 CV195 CH",
+            "price": 450000
+        },
+        {
+            "model": "ELECTRIQUE8 À 10 CV170 À 204 CH",
+            "price": 245000
+        },
+        {
+            "model": "ESSENCE9 CV81 CH",
+            "price": 268000
+        },
+        {
+            "model": "ESSENCE8 À 9 CV115 À 156 CH",
+            "price": 479000
+        },
+        {
+            "model": "ELECTRIQUE11 CV177 CH",
+            "price": 259000
+        },
+        {
+            "model": "HYBRIDE9 CV197 CH",
+            "price": 249900
+        },
+        {
+            "model": "ESSENCE9 CV170 CH",
+            "price": 359900
+        },
+        {
+            "model": "0 CV0 CH",
+            "price": 269900
+        },
+        {
+            "model": "HYBRIDE9 CV224 CH",
+            "price": 660000
+        },
+        {
+            "model": "CONTINUER",
+            "price": 126900
+        },
+        {
+            "model": "2023 • ESSENCE • 23.500 KM",
+            "price": 126900
+        },
+        {
+            "model": "14 18 RÉPONDRE 2 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "MINI": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE BRITANNIQUE. DEPUIS 2000, IL FAIT PARTIE AVEC ROLLS-ROYCE, DU GROUPE ALLEMAND BMW DEPUIS 2000. SON SIÈGE SOCIAL SE SITUE À MUNICH EN ALLEMAGNE. PLUS DE 4,5 MILLION D'EXEMPLAIRES ONT ÉTÉ ÉCOULÉS DEPUIS 2011.",
+            "price": 305000
+        },
+        {
+            "model": "ESSENCE MHEV9 À 11 CV156 À 204 CH",
+            "price": 470000
+        },
+        {
+            "model": "ELECTRIQUE9 CV184 CH",
+            "price": 318500
+        },
+        {
+            "model": "DIESEL MHEV - ESSENCE MHEV8 À 12 CV156 À 218 CH",
+            "price": 542000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 140000
+        },
+        {
+            "model": "COOPER 5 PORTES",
+            "price": 95000
+        },
+        {
+            "model": "COOPER 3 PORTES",
+            "price": 135000
+        },
+        {
+            "model": "32 25 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "ESSAI",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "MITSUBISHI": [
+        {
+            "model": "NEUVE AU MAROC",
+            "price": 289900
+        },
+        {
+            "model": "DIESEL8 CV150 CH",
+            "price": 384000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 260000
+        },
+        {
+            "model": "PAJERO SPORT",
+            "price": 165000
+        },
+        {
+            "model": "L200",
+            "price": 160000
+        },
+        {
+            "model": "47 35 RÉPONDRE 1 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "VIDÉOS",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "NISSAN": [
+        {
+            "model": "MOTOR COMPANY EST UN CONSTRUCTEUR AUTOMOBILE JAPONAIS NÉ SOUS LE NOM DE DATSUN. SON SIÈGE SOCIAL EST À YOKOHAMA DEPUIS 2010. IL FAIT PARTIE DEPUIS 1999 DE L'ALLIANCE RENAULT- QUI A ÉTÉ EN 2017, LE PREMIER GROUPE AUTOMOBILE MONDIAL (EN NOMBRE DE VOITURES PRODUITES).",
+            "price": 149900
+        },
+        {
+            "model": "ESSENCE7 CV100 CH",
+            "price": 249900
+        },
+        {
+            "model": "ESSENCE6 CV114 CH",
+            "price": 279900
+        },
+        {
+            "model": "HYBRIDE10 CV190 CH",
+            "price": 459900
+        },
+        {
+            "model": "JUKE",
+            "price": 138000
+        },
+        {
+            "model": "MICRA",
+            "price": 179000
+        },
+        {
+            "model": "QASHQAI",
+            "price": 225000
+        },
+        {
+            "model": "52 44 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "OPEL": [
+        {
+            "model": "PLUS QU’UN CONSTRUCTEUR AUTOMOBILE,  EST UN FOURNISSEUR DE MOBILITÉ QUI VEUT RENDRE ACCESSIBLE AU PLUS GRAND NOMBRE DANS LE MONDE ENTIER LA QUALITÉ ALLEMANDE, LA RIGUEUR TECHNIQUE AINSI QUE LES INNOVATIONS CONNECTÉES. CRÉÉE EN 1862, PUIS RACHETÉE PAR GENERAL MOTORS EN 1929, LA MARQUE  APPARTIENT AUJOURD'HUI AU GROUPE STELLANTIS.",
+            "price": 99000
+        },
+        {
+            "model": "ELECTRIQUE5 CV8 CH",
+            "price": 189000
+        },
+        {
+            "model": "DIESEL - ESSENCE6 À 7 CV100 À 102 CH",
+            "price": 279000
+        },
+        {
+            "model": "DIESEL6 CV130 CH",
+            "price": 248000
+        },
+        {
+            "model": "ESSENCE7 CV130 CH",
+            "price": 239000
+        },
+        {
+            "model": "ESSENCE MHEV7 CV145 CH",
+            "price": 285000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 83000
+        },
+        {
+            "model": "CORSA",
+            "price": 176000
+        },
+        {
+            "model": "ASTRA",
+            "price": 175000
+        },
+        {
+            "model": "53 26 RÉPONDRE 2 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "PEUGEOT": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE FRANÇAIS DEVENU FILIALE DU GROUPE STELLANTIS DEPUIS 2021. LA GAMME DES VÉHICULES DISPONIBLES AU MAROC SE COMPOSE DE 8 MODÈLES PROPOSÉS AVEC UNE GARANTIE DE 3 ANS OU 100.000 KM.",
+            "price": 198300
+        },
+        {
+            "model": "DIESEL - ESSENCE MHEV6 À 7 CV100 À 110 CH",
+            "price": 343500
+        },
+        {
+            "model": "ELECTRIQUE9 CV156 CH",
+            "price": 280000
+        },
+        {
+            "model": "DIESEL6 CV130 CH",
+            "price": 317000
+        },
+        {
+            "model": "ESSENCE MHEV7 CV145 CH",
+            "price": 473900
+        },
+        {
+            "model": "DIESEL6 CV100 CH",
+            "price": 215000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 255000
+        },
+        {
+            "model": "2008",
+            "price": 86000
+        },
+        {
+            "model": "208",
+            "price": 118000
+        },
+        {
+            "model": "12 2 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "PORSCHE": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE ALLEMAND SPÉCIALISÉ DANS LA FABRICATION DE VOITURES DE SPORT DE LUXE, DE SUV ET DE BERLINES ( THERMIQUES, HYBRIDES ET ÉLECTRIQUES ) DONT LE SIÈGE SOCIAL EST SITUÉ À STUTTGART.",
+            "price": 940000
+        },
+        {
+            "model": "ESSENCE13 CV300 CH",
+            "price": 970000
+        },
+        {
+            "model": "ESSENCE17 À 21 CV385 À 541 CH",
+            "price": 2100000
+        },
+        {
+            "model": "ESSENCE17 À 21 CV394 À 541 CH",
+            "price": 2190000
+        },
+        {
+            "model": "ESSENCE17 CV385 CH",
+            "price": 1800000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE17 À 32 CV470 À 782 CH",
+            "price": 1350000
+        },
+        {
+            "model": "ELECTRIQUE17 À 36 CV408 À 952 CH",
+            "price": 1450000
+        },
+        {
+            "model": "ELECTRIQUE17 CV408 CH",
+            "price": 760000
+        },
+        {
+            "model": "ELECTRIQUE - ESSENCE MHEV11 À 32 CV265 À 640 CH",
+            "price": 1350000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE20 À 32 CV470 À 739 CH",
+            "price": 1400000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 495000
+        },
+        {
+            "model": "MACAN",
+            "price": 720000
+        },
+        {
+            "model": "CAYENNE",
+            "price": 570000
+        },
+        {
+            "model": "52 42 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "ACTU. INTERNATIONALE",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "RENAULT": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE FRANÇAIS FONDÉ PAR LES FRÈRES LOUIS, MARCEL ET FERNAND  EN 1899. IL FAIT PARTIE DE L'ALLIANCE -NISSAN-MITSUBISHI, DONT LE SIÈGE SOCIAL SE SITUE AU PAYS-BAS, QUI EST DEVENU AU PREMIER SEMESTRE 2017 LE PREMIER CONSTRUCTEUR AUTOMOBILE MONDIAL.",
+            "price": 179000
+        },
+        {
+            "model": "DIESEL - ESSENCE6 CV100 À 102 CH",
+            "price": 202000
+        },
+        {
+            "model": "DIESEL - ESSENCE6 À 7 CV100 À 115 CH",
+            "price": 253000
+        },
+        {
+            "model": "HYBRIDE9 CV145 CH",
+            "price": 290000
+        },
+        {
+            "model": "ELECTRIQUE8 CV122 CH",
+            "price": 308000
+        },
+        {
+            "model": "DIESEL6 CV115 CH",
+            "price": 422000
+        },
+        {
+            "model": "ELECTRIQUE9 CV220 CH",
+            "price": 336000
+        },
+        {
+            "model": "HYBRIDE7 CV200 CH",
+            "price": 155000
+        },
+        {
+            "model": "DIESEL6 CV95 CH",
+            "price": 175000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 208000
+        },
+        {
+            "model": "KADJAR",
+            "price": 135000
+        },
+        {
+            "model": "CLIO",
+            "price": 320000
+        },
+        {
+            "model": "MÉGANE E-TECH",
+            "price": 192000
+        },
+        {
+            "model": "5 3 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "SEAT": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE ESPAGNOL, FILIALE DU GROUPE ALLEMAND VOLKSWAGEN DEPUIS 1986. LE SIÈGE SOCIAL DE L'ENTREPRISE CRÉÉE LE 9 MAI 1950 DISPOSE EST BASÉ À MARTORELL, SITUÉE DANS LA RÉGION DE BARCELONE. AUJOURD'HUI ELLE COMPTE À SON ACTIF MOINS D'UNE DIZAINE DE MODÈLES ET UNE TOUTE NOUVELLE MARQUE : CUPRA !",
+            "price": 196900
+        },
+        {
+            "model": "ESSENCE7 CV115 CH",
+            "price": 217900
+        },
+        {
+            "model": "DIESEL8 CV116 À 150 CH",
+            "price": 301000
+        },
+        {
+            "model": "CONTINUER",
+            "price": 128000
+        },
+        {
+            "model": "IBIZA",
+            "price": 230000
+        },
+        {
+            "model": "LEON",
+            "price": 325000
+        },
+        {
+            "model": "25 16 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "SKODA": [
+        {
+            "model": "ŠKODA EST UN CONSTRUCTEUR AUTOMOBILE TCHÈQUE CRÉÉ EN 1895 SOUS LE NOM DE LAURIN & KLEMENT ET APPARTENANT DEPUIS 1991 AU GROUPE AUTOMOBILE ALLEMAND VOLKSWAGEN AG. ET DEPUIS, LA MARQUE CONNAÎT UNE VÉRITABLE MÉTAMORPHOSE AUSSI BIEN EN TERMES DE LINE-UP QU'EN TERMES DE VOLUMES DE VENTES MONDIALES.",
+            "price": 169900
+        },
+        {
+            "model": "ESSENCE6 CV80 À 115 CH",
+            "price": 199900
+        },
+        {
+            "model": "ESSENCE6 CV115 CH",
+            "price": 287535
+        },
+        {
+            "model": "DIESEL8 CV150 CH",
+            "price": 374900
+        },
+        {
+            "model": "CONTINUER",
+            "price": 116000
+        },
+        {
+            "model": "OCTAVIA",
+            "price": 260000
+        },
+        {
+            "model": "KAROQ",
+            "price": 170000
+        },
+        {
+            "model": "62 11 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "SUZUKI": [
+        {
+            "model": "MOTOR CORPORATION EST UN CONSTRUCTEUR JAPONAIS DE MOTOS, D'AUTOMOBILES ET DE MOTEURS DE BATEAUX ; MAIS IL EST AVANT TOUT UN IMPORTANT FABRICANT DE MOTOS. LA MARQUE AU SLOGAN « WAY OF LIFE! » EMPLOIE AUJOURD'HUI PRÈS DE 14 MILLE PERSONNES ET SES VENTES ONT AVOISINÉ LES 3 MILLIONS D'UNITÉS EN 2022.",
+            "price": 189000
+        },
+        {
+            "model": "ESSENCE MHEV7 CV82 CH",
+            "price": 215000
+        },
+        {
+            "model": "SWIFT",
+            "price": 63000
+        },
+        {
+            "model": "22 8 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "TOYOTA": [
+        {
+            "model": "EST LE CONSTRUCTEUR HISTORIQUE AUTOMOBILE JAPONAIS. EN 2017, IL EST DEVENU LE 1ER CONSTRUCTEUR AUTOMOBILE MONDIAL DEVANT LES GROUPES VOLKSWAGEN ET DAIMLER. LEADER DE L'HYBRIDE, PLUSIEURS DE SES MODÈLES SONT AUJOURD'HUI DES BEST-SELLERS DANS DES MARCHÉS DIFFÉRENTS, NOTAMMENT EN ASIE ET AUX ÉTATS-UNIS.",
+            "price": 220200
+        },
+        {
+            "model": "HYBRIDE9 CV116 CH",
+            "price": 256500
+        },
+        {
+            "model": "HYBRIDE8 CV140 CH",
+            "price": 273900
+        },
+        {
+            "model": "HYBRIDE7 CV116 CH",
+            "price": 303900
+        },
+        {
+            "model": "HYBRIDE10 CV122 CH",
+            "price": 358900
+        },
+        {
+            "model": "HYBRIDE14 CV218 À 222 CH",
+            "price": 667000
+        },
+        {
+            "model": "DIESEL11 CV204 CH",
+            "price": 463900
+        },
+        {
+            "model": "ZEEKR",
+            "price": 128000
+        },
+        {
+            "model": "YARIS",
+            "price": 125000
+        },
+        {
+            "model": "70 37 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "ESSAI",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "VOLKSWAGEN": [
+        {
+            "model": "EST UN CONSTRUCTEUR AUTOMOBILE ALLEMAND. LA SOCIÉTÉ EST INITIALEMENT CRÉÉE À L'INITIATIVE DU FRONT ALLEMAND DU TRAVAIL. LA MARQUE  APPARTIENT AU GROUPE  AG QUI EST EN 2018, LE PREMIER CONSTRUCTEUR MONDIAL DE VÉHICULES DEVANT TOYOTA AVEC 10,8 MILLIONS D'UNITÉS VENDUES.",
+            "price": 329000
+        },
+        {
+            "model": "DIESEL8 CV150 CH",
+            "price": 319000
+        },
+        {
+            "model": "ESSENCE6 CV116 CH",
+            "price": 349000
+        },
+        {
+            "model": "DIESEL12 CV286 CH",
+            "price": 325000
+        },
+        {
+            "model": "CONTINUER",
+            "price": 168000
+        },
+        {
+            "model": "JETTA",
+            "price": 320000
+        },
+        {
+            "model": "TOUAREG",
+            "price": 149000
+        },
+        {
+            "model": "TOURAN",
+            "price": 155000
+        },
+        {
+            "model": "54 29 RÉPONDRE",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "ESSAI",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ],
+    "VOLVO": [
+        {
+            "model": "FONDÉ EN 1927 À GÖTEBORG,  EST UN CONSTRUCTEUR AUTOMOBILE SUÉDOIS. LES VOITURES  SONT CONÇUES DANS LE BUT DE S'ADAPTER AUX CONDITIONS CLIMATIQUES DIFFICILES DE L'HIVER SUÉDOIS, AVEC UNE ATTENTION PARTICULIÈRE SUR LA SÉCURITÉ, L'UNE DES PRIORITÉS DE LA MARQUE DEPUIS SES DÉBUTS ET À CE JOUR. EN 1999, LA MARQUE EST PASSÉE SOUS LE GIRON DU GROUPE FORD MOTOR COMPANY AVANT DE DEVENIR LA PROPRIÉTÉ DU CHINOIS GEELY EN 2010.",
+            "price": 750000
+        },
+        {
+            "model": "HYBRIDE16 CV462 CH",
+            "price": 399000
+        },
+        {
+            "model": "ELECTRIQUE18 CV272 À 428 CH",
+            "price": 550000
+        },
+        {
+            "model": "ELECTRIQUE18 CV231 CH",
+            "price": 380000
+        },
+        {
+            "model": "ESSENCE MHEV11 CV163 CH",
+            "price": 630000
+        },
+        {
+            "model": "ELECTRIQUE18 CV231 À 408 CH",
+            "price": 630000
+        },
+        {
+            "model": "HYBRIDE RECHARGEABLE16 CV462 CH",
+            "price": 750000
+        },
+        {
+            "model": "ZEEKR",
+            "price": 360000
+        },
+        {
+            "model": "XC40",
+            "price": 111000
+        },
+        {
+            "model": "S40",
+            "price": 410000
+        },
+        {
+            "model": "XC60",
+            "price": 239000
+        },
+        {
+            "model": "21 9 RÉPONDRE 1 RÉPONSE(S)",
+            "price": 700000
+        },
+        {
+            "model": "VOITURES NEUVES",
+            "price": 448000
+        },
+        {
+            "model": "ROX 01",
+            "price": 378900
+        },
+        {
+            "model": "KIA SORENTO HEV",
+            "price": 299900
+        },
+        {
+            "model": "* PRIX PUBLIC AU MAROC HORS FRAIS D'IMMATRICULATION ET PEINTURE MÉTALLISÉE",
+            "price": 340900
+        },
+        {
+            "model": "1.6 CRDI 136 DCT ACTIVE",
+            "price": 359900
+        },
+        {
+            "model": "HYUNDAI TUCSON",
+            "price": 359900
+        },
+        {
+            "model": "1.5 DM-I 217 AT CONFORT",
+            "price": 339900
+        },
+        {
+            "model": "NOUVEAUTÉ MAROC",
+            "price": 185000
+        },
+        {
+            "model": "MOTOS NEUVES",
+            "price": 54950
+        },
+        {
+            "model": "HONDA X-ADV",
+            "price": 155000
+        },
+        {
+            "model": "APRILIA RS",
+            "price": 67000
+        }
+    ]
+}
